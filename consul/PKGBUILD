@@ -9,7 +9,7 @@
 #   - https://developer.hashicorp.com/consul/docs/connect/proxies/envoy
 
 pkgname="service-discover-base"
-pkgver="2.1.0" # renovate: datasource=github-releases depName=hashicorp/consul
+pkgver="2.1.1" # renovate: datasource=github-releases depName=hashicorp/consul
 pkgrel="1"
 pkgdesc="Service discover binary, based on HashiCorp Consul"
 maintainer="Zextras <packages@zextras.com>"
@@ -30,7 +30,7 @@ source=(
 )
 
 sha256sums=(
-  '208087b8f4d546cd186849ebfa162b5a34703dbdc5ee75f96d061177690f7b8d'
+  'cf40a4b893428714e75992adcdf30a85d41afd5d20ab547a7b90cc6e43e7f79e'
   'd5c95901ad8cb5245cb460ebcb597af10005a7ee13cd00618e47ffda882675ac'
   'ad222d3d5f8474a48ec8fe1827512ab78285e0be84e065a7b3037abcfeb58bb9'
   'ee3f2413084b52f5cfa310ce5e1311d86283848e5405cad992365dfea1db80ce'
